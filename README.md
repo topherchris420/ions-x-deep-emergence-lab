@@ -1,14 +1,20 @@
+<div align="center">
+
 # IONS-X Deep Emergence Lab
 
-> A reproducible sandbox for asking whether collective sensing can recover structure in a changing field—and what remains when that structure is removed.
+**A reproducible sandbox for asking whether collective sensing can recover structure in a changing field, and what remains when that structure is removed.**
 
-[![CI](https://github.com/topherchris420/ions-x-deep-emergence-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/topherchris420/ions-x-deep-emergence-lab/actions/workflows/ci.yml)
-![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[CI workflow](.github/workflows/ci.yml) · Python 3.10+ (CI: 3.10–3.12) · [MIT license](LICENSE)
+
+**[Start with one experiment](#start-with-one-experiment)** · [Explore the paired control](#ask-what-survives-the-control) · [Experiment design and limitations](docs/experiment-design.md)
+
+<br />
 
 ![Actual simulation: driven field with moving operators, operator-consensus association map, and observation log](docs/assets/demo.gif)
 
 *Recorded simulation, seed 42. Forty moving operators sample a 32 × 32 driven field over 80 frames. In the association map, line width and labels show the share of operators detecting each pair in the current window.*
+
+</div>
 
 IONS-X places moving sensing agents inside a four-channel field. Agents retain observations, measure rolling correlations, and contribute to a shared, decaying association graph. You can watch a run, analyze sensor CSVs, or run paired synthetic experiments without rendering a single frame.
 
